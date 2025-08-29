@@ -5,4 +5,5 @@
 * Integrate [Foundation Models](https://developer.apple.com/documentation/FoundationModels)
 * [Gesture Classifier Model](https://developer.apple.com/tutorials/sample-apps/getstartedwithmachinelearning-recognizegestures)
 * Solve hand and pencil occlusion problem
-* 
+* Switch to [MambaVision](https://research.nvidia.com/publication/2025-06_mambavision-hybrid-mamba-transformer-vision-backbone) instead of using CreateML
+* Training data at minimum 10,000 testing images and check out [3D MNIST](https://www.kaggle.com/datasets/daavoo/3d-mnist)
